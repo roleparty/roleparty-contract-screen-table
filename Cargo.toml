@@ -3,3 +3,10 @@ name = "roleparty-contract-screen-table"
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
+
+[dependencies]
+roleparty-contract-commons = { git = "https://github.com/roleparty/roleparty-contract-commons", tag = "v0.1.0" }
+serde = { version = "1.0.229", features = ["derive"] }
+
+[dev-dependencies]
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread"] }
