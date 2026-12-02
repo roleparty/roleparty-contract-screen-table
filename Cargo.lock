@@ -624,7 +624,7 @@ dependencies = [
 
 [[package]]
 name = "roleparty-contract-screen-table"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "roleparty-contract-commons",
  "serde",
